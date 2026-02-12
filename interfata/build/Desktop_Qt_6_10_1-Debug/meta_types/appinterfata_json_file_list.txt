@@ -1,0 +1,1 @@
+/home/carina/Desktop/retele/proiect/interfata/build/Desktop_Qt_6_10_1-Debug/appinterfata_autogen/include/../EWIEGA46WW/moc_NetworkManager.cpp.json

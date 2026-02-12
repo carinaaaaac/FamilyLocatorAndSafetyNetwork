@@ -1,0 +1,6 @@
+module interfata
+typeinfo appinterfata.qmltypes
+prefer :/interfata/
+Main 1.0 Main.qml
+depends QtQuick
+

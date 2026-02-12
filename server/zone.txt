@@ -1,0 +1,55 @@
+România aproximativ are:
+
+Latitudine: 43.6 → 48.7
+
+Longitudine: 20.3 → 29.7
+//bucuresti,timisoara,iasi,cluj,constanta --> safe zones
+//centru bucuresti
+44.4268 26.1025
+
+//centru timisoara
+45.7489 21.2087
+
+//centru iasi
+47.1585 27.6014
+
+//centru cluj
+46.7712 23.6236
+
+//centru constanta
+44.1598  28.6348
+
+//centru brasov
+45.6550 25.6108
+
+//marginea bucurestiului
+44.5500 26.3000
+
+//o zona random
+46.0000 24.0000 //ion popescu e aici
+
+//munti
+45.3000 25.3000 //ana popescu e aici
+
+//safe zones de adaugat
+
+Craiova
+44.3302
+23.7949
+3000
+Galați
+45.4350
+28.0073
+3000
+Ploiești
+44.94
+26.03
+2500
+Oradea
+47.0722
+21.9211
+2500
+Sibiu
+45.7983
+24.1256
+2500

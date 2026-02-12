@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "SafeZoneModel",
+            "lineNumber": 10,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 26,
+                    "name": "loadFromDatabase",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "SafeZoneModel",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractListModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "SafeZones.h",
+    "outputRevision": 69
+}
